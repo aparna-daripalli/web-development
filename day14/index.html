@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selectors</title>
+    <style>
+        /*Element selector*/
+        div{
+            background-color: orange;
+        }
+        /*class selector*/
+        .yellow {
+            background-color: pink;
+        }
+        /*id selector*/
+        #blue {
+            background-color: rgb(126, 126, 223);
+        }
+        /*child selector*/
+        div > p {
+            background-color: aqua;
+            color:blueviolet
+        }
+        /*Descendant selecor*/
+        div p {
+            background-color: bisque;
+            color: rgb(8, 33, 9);
+        }
+        /* Universal Selector(*) This is the  selector used to select the all elements*/
+        * {
+            margin:0.9;
+            padding:0.7;
+        }
+        /* Pseudo selectors*/
+        a:visited{
+            color: rgb(255, 0, 179);
+        }
+        a:link{
+            color: green;
+        }
+        a:active{
+           background-color: red;
+        }
+        a:hover{
+            background-color: yellow;
+        }
+        p:first-child{
+            background-color: rgb(222, 106, 106);
+        }
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p> this is the first para</p>
+        <p>this is the second para</p>
+    </main>
+    <div>This is a div tag and now we gonna apply the internal css for this tag
+        <p> this is a paragraph tag inside div class</p>
+    </div>
+    <div>
+        <article>
+            <p>As we see here p is inside the article and article is inside the div in this situation whatever css we apply for para as a child class it cannot acsses the css instead we use the descendent selector it give acces to para as any tag there in betwwen div and para it ignores it we can use it as div p</p>
+        </article>
+    </div>
+    <div class="yellow">This is a div tag but here we applied class, so if we want separate color for this second div we need to mention the class name as .red while applying the css for this tag</div>
+    <div id="blue">This is a div tag but we added id for this so while appling css ,for ids we have to keep # symbol and mentionn the id name as #blue </div>
+    <a href="https://www.google.com">Go to google</a>
+    <a href="http://WWW.facebook.com">Go to facebook</a>
+</body>
+
+</html>
